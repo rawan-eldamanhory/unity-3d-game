@@ -1,0 +1,26 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+MonoBleedingEdge/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Visual Studio / Rider / VSCode temporary files
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Ignore executables and runtime
+*.exe
+*.dll
